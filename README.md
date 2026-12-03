@@ -1,5 +1,7 @@
 # Calendario de Adviento 2026
 
+Calendario de adviento para mi novia.
+
 Aplicación React + Vite para un calendario personal con dos rutas públicas:
 
 - Invitada: `/invite` (la raíz `/` también muestra esta vista).
