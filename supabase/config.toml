@@ -1,0 +1,7 @@
+project_id = "advent-calendar-2026"
+
+[functions.guest-calendar]
+verify_jwt = false
+
+[functions.admin-calendar]
+verify_jwt = false
